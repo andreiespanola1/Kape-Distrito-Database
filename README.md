@@ -1,4 +1,4 @@
-# Kape Distrito Co. — Database System
+# Kape Distrito — Database System
 
 A centralized, Third Normal Form (3NF) MySQL/MariaDB relational database built for **Kape Distrito Co.**, an 8-branch regional coffee shop chain. Created for **CS105 – Information Management**.
 
